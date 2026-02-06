@@ -99,11 +99,11 @@ Should show:
 ```json
 {
   "google": {
-    "client_id": "915673616124-toenvmcr97t350n208kdpnvjtqiq8r7t.apps.googleusercontent.com",
+    "client_id": "<your-google-client-id>",
     "redirect": "https://yakan-webapp-production.up.railway.app/auth/google/callback"
   },
   "facebook": {
-    "client_id": "871447252435350",
+    "client_id": "<your-facebook-app-id>",
     "redirect": "https://yakan-webapp-production.up.railway.app/auth/facebook/callback"
   }
 }
