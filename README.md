@@ -1,5 +1,10 @@
 # 🎉 YAKAN - Real-Time Order Notification System Complete!
 
+**[DEVELOPMENT BRANCH] - New Features in Development**
+- Enhanced UI/UX improvements
+- Real-time notifications upgrade
+- Mobile app optimization
+
 ## 🚀 Quick Start
 
 ### First Time Setup
